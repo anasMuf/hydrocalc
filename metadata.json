@@ -1,0 +1,6 @@
+{
+  "name": "HydroCalc — Kalkulator & Simulasi 3D Pengisian Air",
+  "description": "Hitung estimasi waktu pengisian gelas, bak mandi, tandon, drum, dan ember lengkap dengan visualisasi 3D interaktif, pengaturan isi awal, kalibrasi debit, dan countdown timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
